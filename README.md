@@ -350,16 +350,6 @@ copies or substantial portions of the Software.
 - **Community Contributors** - Bug reports and feature suggestions
 - **Beta Testers** - Invaluable feedback and quality assurance
 
----
-
-## 📞 Support
-
-### Getting Help
-- 📧 **Email**: support@bahundrun.com
-- 💬 **Discord**: [Join our community](https://discord.gg/bahundrun)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/Bahun-D-Run/issues)
-- 📖 **Wiki**: [Detailed Documentation](https://github.com/yourusername/Bahun-D-Run/wiki)
-
 ### FAQ
 **Q: How do I unlock new characters?**
 A: Collect coins during gameplay and purchase skins in the customization menu.
@@ -376,7 +366,6 @@ A: Please use our GitHub Issues page with detailed reproduction steps.
 
 **⭐ Star this project if you found it helpful! ⭐**
 
-Made with ❤️ by the Bahun-D-Run Development Team
 
 [🔝 Back to Top](#-bahun-d-run-ultimate-3d-endless-runner)
 
