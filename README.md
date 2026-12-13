@@ -365,7 +365,7 @@ A: Please use our GitHub Issues page with detailed reproduction steps.
 <div align="center">
 
 
-**⭐ If you found it helpful, star this project! ⭐**
+**⭐⭐ If you found it helpful, star this project! ⭐⭐**
 
 
 [🔝 Back to Top](#-bahun-d-run-ultimate-3d-endless-runner)
